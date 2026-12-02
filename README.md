@@ -2,11 +2,11 @@
 
 Back-end developer at [Swati Tech](https://swatitech.com), Lahore.
 
-- Build APIs and services in Python
-- Make slow systems fast: cut a live update from 810 ms to 28 ms by separating it from the heavy reports
-- Real-time dashboards that update live
-- Put video AI into production: cut GPU use from 77% to 28% by analysing every second video frame instead of every frame
-- Set up and deploy apps on the cloud
-- Side project: **Wardo**, an AI wardrobe app
+- Build APIs in Python, mostly the kind that return what the docs say they return
+- Make slow things fast: one screen went from 810 ms to 28 ms once it stopped waiting on work it never needed
+- Real-time dashboards, because pressing refresh is apparently not a feature
+- Video AI in production: GPU use from 77% to 28% by checking every second frame. The fire was still there in the next one
+- Deploy to the cloud, and can usually tell you which server the app is actually on
+- Side project: **Wardo**, an AI wardrobe app, since my own wardrobe clearly needed the help
 
 [LinkedIn](https://linkedin.com/in/hamyoun-rashid) · [Email](mailto:hamyounrasheed01@gmail.com)

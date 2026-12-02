@@ -9,4 +9,4 @@ Back-end developer at [Swati Tech](https://swatitech.com), Lahore.
 - Deploy to the cloud, and can usually tell you which server the app is actually on
 - Side project: **Wardo**, an AI wardrobe app, since my own wardrobe clearly needed the help
 
-[LinkedIn](https://linkedin.com/in/hamyoun-rashid) · [Email](mailto:hamyounrasheed01@gmail.com)
+[Email](mailto:hamyounrasheed01@gmail.com)

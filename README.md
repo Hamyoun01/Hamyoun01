@@ -1,24 +1,23 @@
-Backend engineer at [Swatitech](https://swatitech.com) · Lahore, Pakistan
+### Hi, I'm Hamyoun
 
----
+Back-end developer at [Swati Tech](https://swatitech.com) in Lahore, Pakistan. I work on Secureye, an AI video analytics platform for camera networks built on NVIDIA DeepStream.
 
-I build APIs, auth systems, and data pipelines. Python is my primary tool.
+I build Python and FastAPI services, real-time APIs over WebSockets and Redis, and PostgreSQL performance work. I like following a problem across layers: from the database through the React dashboard, into the C++ side of the video pipeline, and out to AWS.
 
-Currently working on **Wardo** — an AI wardrobe app with clothing categorisation, background removal, and outfit generation. FastAPI backend with async SQLAlchemy, JWT + RBAC auth, Redis caching, and Gemini/Groq for vision inference.
+On the side I'm building **Wardo**, an AI wardrobe app: a FastAPI backend with async SQLAlchemy and PostgreSQL, a Next.js PWA and a Flutter client, with clothing categorisation through Gemini and Groq.
 
-**Stack**
+#### Stack
 
-```
-Languages   Python 3.12
-Frameworks  FastAPI, SQLAlchemy (async), Alembic, Pydantic v2
-Databases   PostgreSQL, Redis
-Auth        JWT, bcrypt, RBAC
-AI          Google Gemini, Groq Llama, rembg / BiRefNet
-Infra       Linux, Docker, GitHub Actions
-```
+| Area | Tools |
+| --- | --- |
+| Languages | Python, SQL, JavaScript, C++, Bash |
+| Backend | FastAPI, Django and DRF, SQLAlchemy (async), Alembic, Pydantic v2 |
+| Data | PostgreSQL, Redis |
+| Real-time | WebSockets, Redis Streams and pub/sub |
+| AI and vision | NVIDIA DeepStream, TensorRT, ONNX, YOLO, Gemini, Groq |
+| Infra | AWS, Terraform, Docker, GitHub Actions, Linux |
+| Frontend | React, Vite, Tailwind, Next.js |
 
-**Contact**
+#### Contact
 
-- GitHub — [@Hamyoun01](https://github.com/Hamyoun01)
-- LinkedIn — [hamyoun-rashid](https://linkedin.com/in/hamyoun-rashid)
-- Company — [Swatitech](https://swatitech.com)
+[LinkedIn](https://linkedin.com/in/hamyoun-rashid) · [Email](mailto:hamyounrasheed01@gmail.com)
